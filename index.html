@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vinaya Kumara C - Web Developer Portfolio</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <a href="#home" class="logo">Vinaya Kumara C</a>
+
+        <i class='bx bx-menu' id="menu-icon"></i>
+
+        <nav class="navbar">
+            <a href="#home" class="active">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#services">Services</a>
+            <a href="#projects">Projects</a>
+            <a href="#certifications">Certifications</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="theme-toggle" id="theme-toggle">
+            <i class='bx bx-sun'></i>
+        </div>
+    </header>
+
+    <section class="home" id="home">
+        <div class="home-content">
+            <h3>Hello, It's Me</h3>
+            <h1>Vinaya Kumara C</h1>
+            <h3>And I'm a <span class="multiple-text">Web Developer</span></h3>
+            <p>Welcome to my portfolio! I specialize in creating modern, responsive, and user-friendly websites. Let's build something amazing together.</p>
+            
+            <div class="social-icons">
+                <a href="https://www.linkedin.com/in/vinaya-kumara-c/"><i class='bx bxl-linkedin'></i></a>
+                <a href="https://github.com/VinayaKumaraC"><i class='bx bxl-github'></i></a>
+                <a href="https://x.com/vinaya6825"><i class='bx bxl-twitter'></i></a>
+                <a href="#"><i class='bx bxl-instagram'></i></a>
+            </div>
+            <p></p>
+            <a href="your-resume.pdf" class="btn" download>Download Resume</a>
+        </div>
+
+        <div class="home-img">
+            <img src="images/home_sec.png"alt="Your Profile Picture">
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <div class="about-img">
+            <img src="images/about.png" alt="Profile Picture">
+        </div>
+
+        <div class="about-content">
+            <h2 class="heading">About <span>Me</span></h2>
+            <h3>Full Stack Developer</h3>
+            <p>I am a passionate developer with a love for clean code and beautiful design. I have experience working with both front-end and back-end technologies to deliver complete web solutions. My journey started with a simple 'Hello World' program, and since then, I've fallen in love with building responsive and intuitive applications.</p>
+            
+            <a href="#" class="btn">Read More</a>
+        </div>
+    </section>
+
+    <section class="skills" id="skills">
+        <h2 class="heading">My <span>Skills</span></h2>
+
+        <div class="skills-container">
+            <div class="skill-bar">
+                <div class="skill-info">
+                    <p>HTML</p>
+                    <p>95%</p>
+                </div>
+                <div class="progress-line" style="--w: 95%;"><span></span></div>
+            </div>
+            <div class="skill-bar">
+                <div class="skill-info">
+                    <p>CSS</p>
+                    <p>90%</p>
+                </div>
+                <div class="progress-line" style="--w: 90%;"><span></span></div>
+            </div>
+            <div class="skill-bar">
+                <div class="skill-info">
+                    <p>JavaScript</p>
+                    <p>80%</p>
+                </div>
+                <div class="progress-line" style="--w: 80%;"><span></span></div>
+            </div>
+            <div class="skill-bar">
+                <div class="skill-info">
+                    <p>React</p>
+                    <p>75%</p>
+                </div>
+                <div class="progress-line" style="--w: 75%;"><span></span></div>
+            </div>
+            <div class="skill-bar">
+                <div class="skill-info">
+                    <p>Node.js</p>
+                    <p>70%</p>
+                </div>
+                <div class="progress-line" style="--w: 70%;"><span></span></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="services" id="services">
+        <h2 class="heading">My <span>Services</span></h2>
+
+        <div class="services-container">
+            <div class="service-card">
+                <i class='bx bx-code-alt'></i>
+                <h3>Web Development</h3>
+                <p>Building responsive, fast, and secure websites from the ground up using modern technologies.</p>
+                <a href="#" class="btn">Learn More</a>
+            </div>
+            <div class="service-card">
+                <i class='bx bx-palette'></i>
+                <h3>UI/UX Design</h3>
+                <p>Designing intuitive and engaging user interfaces that provide a seamless user experience.</p>
+                <a href="#" class="btn">Learn More</a>
+            </div>
+            <div class="service-card">
+                <i class='bx bx-mobile-alt'></i>
+                <h3>Responsive Design</h3>
+                <p>Ensuring your website looks and functions perfectly on all devices, from desktops to mobile phones.</p>
+                <a href="#" class="btn">Learn More</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="projects" id="projects">
+        <h2 class="heading">Latest <span>Projects</span></h2>
+
+        <div class="projects-container">
+            <div class="project-card">
+                <img src="project/Cloud E-Election Portal.jpg" alt="E-Election Portal">
+                <div class="project-layer">
+                    <h4>Cloud CR-Election Portal</h4>
+                    <p>A secure, scalable College CR-election system built on cloud-native infrastructure in AWS.</p>
+                    <a href="#"><i class='bx bx-link-external'></i></a>
+                </div>
+            </div>
+            
+            <div class="project-card">
+                <img src="project/Personal Expense Tracker.png" alt="Expense Tracker">
+                <div class="project-layer">
+                    <h4>Personal Expense Tracker</h4>
+                    <p>A responsive web app to track daily expenses and visualize spending habits.</p>
+                    <a href="#"><i class='bx bx-link-external'></i></a>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <img src="project/Personal Portfolio.jpg" alt="Portfolio Website Project">
+                <div class="project-layer">
+                    <h4>My Personal Portfolio</h4>
+                    <p>The very website you are looking at now, built using HTML, CSS, and JavaScript.</p>
+                    <a href="#home"><i class='bx bx-link-external'></i></a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+    
+   <section class="certifications" id="certifications">
+        <h2 class="heading">My <span>Certifications</span></h2>
+        
+        <div class="certifications-container">
+
+            <div class="certification-card">
+                <h3>AWS Cloud Architecting</h3>
+                <p>Completed 60 hours of cloud architecture training from **AWS Academy**.</p>
+                <a href="certificate/Cloud_Architecting_certificate.pdf" target="_blank" class="btn">View Certificate</a>
+            </div>
+
+            <div class="certification-card">
+                <h3>AWS Web App Builder</h3>
+                <p>Completed 12 hours of web application development training from **AWS Academy**.</p>
+                <a href="certificate/AWS_Academy_Cloud_Web_Application_Builder_Badge20250223-27-m1ndff.pdf" target="_blank" class="btn">View Certificate</a>
+            </div>
+
+            <div class="certification-card">
+                <h3>PHP and MySQL</h3>
+                <p>Completed and passed the exam for PHP & MySQL database training from **IIT Bombay**.</p>
+                <a href="certificate/PHP and MysQL Participant-Certificate.pdf" target="_blank" class="btn">View Certificate</a>
+            </div>
+
+            <div class="certification-card">
+                <h3>Employability Skills</h3>
+                <p>Completed 123 hours of JobReady employability skills training from the **Wadhwani Foundation**.</p>
+                <a href="certificate/Wadhwani Foundation Certificate - 6691554ddf0858b2fc5c531c.pdf" target="_blank" class="btn">View Certificate</a>
+            </div>
+
+            <div class="certification-card">
+                <h3>Advanced Software Engineering</h3>
+                <p>Completed a **Walmart Global Tech** simulation in Data Structures & Software Architecture.</p>
+                <a href="certificate/Walmart-Advanced Software Engineering Job.pdf" target="_blank" class="btn">View Certificate</a>
+            </div>
+
+            <div class="certification-card">
+                <h3>Data Visualisation</h3>
+                <p>Completed a **TATA Group** practical task on creating effective visuals and communicating insights.</p>
+                <a href="certificate/Tata Group Data Visualisation Empowering Business with Effective Insights Completion Certificate.pdf" target="_blank" class="btn">View Certificate</a>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="contact" id="contact">
+        <h2 class="heading">Contact <span>Me!</span></h2>
+
+        <form action="#">
+            <div class="input-box">
+                <input type="text" placeholder="Full Name" required>
+                <input type="email" placeholder="Email Address" required>
+            </div>
+            <textarea name="message" cols="30" rows="10" placeholder="Your Message" required></textarea>
+            
+            <input type="submit" value="Send Message" class="btn">
+        </form>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2025 Vinaya Kumara C. All Rights Reserved.</p>
+        </br>
+            <div class="footer-buttons">
+                <a href="tel:9480912499" class="footer-btn">
+                    <i class='bx bxs-phone-call'></i> Call Me
+                </a>
+                <a href="mailto:vk544114@gmail.com" class="footer-btn">
+                    <i class='bx bxs-envelope'></i> Email Me
+                </a>
+            </div>
+        </div>
+
+        <a href="#home" class="scroll-to-top"><i class='bx bx-up-arrow-alt'></i></a>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
